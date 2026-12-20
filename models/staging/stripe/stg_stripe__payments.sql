@@ -4,6 +4,6 @@ select
     paymentmethod,
     status,
     amount / 100 as amount, -- cents converted to dollars
-    created as created_at
+    _batched_at
 
 from {{ source('stripe', 'payments') }}
