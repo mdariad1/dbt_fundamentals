@@ -1,16 +1,20 @@
 sources:
   - name: jaffle_shop
+    description: "the raw data from the jaffle shop"
     database: raw
     schema: jaffle_shop
     tables:
       - name: customers
+        description: "the raw customer data"
         columns:
         - name: id
+          description: "primary key for this table"
           data_tests:
             - not_null
             - unique
       
       - name: orders
+        description: "the raw order data"
         config:
           loaded_at_field: _etl_loaded_at
           freshness:

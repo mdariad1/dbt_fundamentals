@@ -1,7 +1,9 @@
 models:
   - name: stg_jaffle_shop__customers
+    description: "one unique customer per row"
     columns:
       - name: customer_id
+        description: "primary key for this table"
         data_tests:
           - not_null
           - unique
@@ -12,6 +14,7 @@ models:
           - not_null
           - unique
       - name: status
+        description: '{{ doc("order_status") }}'
         data_tests:
           - accepted_values:
               arguments:
