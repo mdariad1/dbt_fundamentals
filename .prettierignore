@@ -1,0 +1,10 @@
+# dbt build artifacts and installed packages
+target/
+logs/
+dbt_packages/
+dbt_internal_packages/
+dbt_modules/
+package-lock.yml
+
+# Prettier has no Jinja-aware SQL support
+*.sql

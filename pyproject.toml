@@ -1,0 +1,11 @@
+[tool.sqlfmt]
+line_length = 88
+# Python's glob skips dot-folders (e.g. target/.lsp), so they need their own pattern
+exclude = [
+    "target/**/*",
+    "target/.*/**/*",
+    "logs/**/*",
+    "dbt_packages/**/*",
+    "dbt_internal_packages/**/*",
+    "dbt_modules/**/*",
+]
