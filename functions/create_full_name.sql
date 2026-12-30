@@ -1,0 +1,1 @@
+LOWER(first_name) || ' ' || LOWER(last_name)
